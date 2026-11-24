@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "name": "cmu-re-no-streaming",
+  "version": "0.0.0",
+  "author": "CMU-Revised",
+  "targetCMU": "74.00.324A",
+  "category": "System mods",
+  "description": "Meta package: turns off Pandora, Stitcher, Aha and SiriusXM.",
+  "minDaemon": "0.1.0",
+  "depends": "cmu-re-store (>= 0.13.4), cmu-re-no-pandora (>= 0.6.0), cmu-re-no-stitcher (>= 0.6.0), cmu-re-no-aha (>= 0.6.0), cmu-re-no-siriusxm (>= 0.6.0)",
+  "conflicts": "",
+  "restart": true,
+  "files": []
+}
